@@ -95,34 +95,67 @@
         </div>
       </div>
     </div>
-    <div style="position:relative;display:flex;align-items:center;justify-content:center;height:400px">
-      <div style="position:absolute;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,0.05),transparent 70%);filter:blur(50px)"></div>
-      <div class="nfc-card-1" style="position:relative;z-index:10;width:292px;height:182px;border-radius:18px;padding:22px 24px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid rgba(255,255,255,0.1);box-shadow:0 28px 72px rgba(0,0,0,0.8),0 0 0 1px rgba(255,255,255,0.04);background:linear-gradient(135deg,#111 0%,#0a0a0a 50%,#181818 100%);transform:rotate(-4deg)">
-        <div style="display:flex;justify-content:space-between;align-items:flex-start">
-          <div>
-            <div style="color:#444;font-size:8px;font-weight:700;letter-spacing:.15em;font-family:'Poppins',sans-serif;margin-bottom:5px">ENTERPRISE</div>
-            <div style="color:#fff;font-family:'Poppins',sans-serif;font-weight:700;font-size:16px;line-height:1.2">Your Name</div>
-            <div style="color:#444;font-size:11px;margin-top:3px">Chief Marketing Officer</div>
+    <div class="nct-demo-wrap">
+      <div class="nct-demo" role="img" aria-label="Animation: a Nectech card is tapped on the back of a phone and the phone opens the card owner's profile website">
+        <div class="nct-glow"></div>
+        <!-- sample card -->
+        <div class="nct-dcard">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start">
+            <div>
+              <div style="color:#15B3A4;font-size:7px;font-weight:700;letter-spacing:.15em;font-family:'Poppins',sans-serif;margin-bottom:4px">NFC SMART CARD</div>
+              <div style="color:#fff;font-family:'Poppins',sans-serif;font-weight:700;font-size:14px;line-height:1.2">Your Name</div>
+              <div style="color:#666;font-size:10px;margin-top:2px">Founder, Your Company</div>
+            </div>
+            <svg width="16" height="16" fill="none" stroke="#aaa" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 017.424 0M5.106 11.856c3.807-3.808 9.98-3.808 13.788 0M1.924 8.674c5.565-5.565 14.587-5.565 20.152 0M12.53 18.22l-.53.53-.53-.53a.75.75 0 011.06 0z"/></svg>
           </div>
-          <div style="position:relative;width:34px;height:34px;display:flex;align-items:center;justify-content:center">
-            <div class="pulse-ring" style="position:absolute;width:34px;height:34px;border-radius:50%;border:1.5px solid rgba(255,255,255,0.18)"></div>
-            <svg width="18" height="18" fill="none" stroke="#aaa" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 017.424 0M5.106 11.856c3.807-3.808 9.98-3.808 13.788 0M1.924 8.674c5.565-5.565 14.587-5.565 20.152 0M12.53 18.22l-.53.53-.53-.53a.75.75 0 011.06 0z"/></svg>
+          <div style="display:flex;justify-content:space-between;align-items:flex-end">
+            <div style="font-family:'Poppins',sans-serif;font-size:8px;font-weight:700;letter-spacing:.08em;color:rgba(255,255,255,0.4)">NEC<span style="color:#e0e0e0">TECH</span></div>
+            <div style="width:24px;height:16px;border-radius:3px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1)"></div>
           </div>
         </div>
-        <div style="display:flex;justify-content:space-between;align-items:flex-end">
-          <div style="color:#333;font-size:10px">alex@company.com<br>+1 (555) 234-5678</div>
-          <div style="width:28px;height:18px;border-radius:3px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.09)"></div>
+        <!-- tap rings -->
+        <div class="nct-ring"></div><div class="nct-ring r2"></div>
+        <!-- phone -->
+        <div class="nct-phone">
+          <div class="nct-notch"></div>
+          <div class="nct-screen">
+            <div class="nct-lock">
+              <div style="font-family:'Poppins',sans-serif;font-size:40px;font-weight:600;color:#eee;line-height:1.1">9:41</div>
+              <div class="nct-hint">
+                <svg width="22" height="22" fill="none" stroke="#15B3A4" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 017.424 0M5.106 11.856c3.807-3.808 9.98-3.808 13.788 0M1.924 8.674c5.565-5.565 14.587-5.565 20.152 0M12.53 18.22l-.53.53-.53-.53a.75.75 0 011.06 0z"/></svg>
+                <span>Hold a Nectech card<br>near the phone</span>
+              </div>
+            </div>
+            <div class="nct-notif">
+              <div style="width:22px;height:22px;border-radius:6px;background:#15B3A4;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+                <svg width="13" height="13" fill="none" stroke="#fff" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 017.424 0M5.106 11.856c3.807-3.808 9.98-3.808 13.788 0M1.924 8.674c5.565-5.565 14.587-5.565 20.152 0M12.53 18.22l-.53.53-.53-.53a.75.75 0 011.06 0z"/></svg>
+              </div>
+              <div style="min-width:0">
+                <div style="font-size:8.5px;font-weight:700;color:#fff">Nectech card detected</div>
+                <div style="font-size:8px;color:#aaa">Opening profile...</div>
+              </div>
+            </div>
+            <div class="nct-site">
+              <div class="nct-url">&#128274; nectech.vercel.app/your-name</div>
+              <div class="nct-cover"></div>
+              <div class="nct-avatar">YN</div>
+              <div style="text-align:center;padding:0 10px">
+                <div style="font-family:'Poppins',sans-serif;font-weight:700;font-size:12px;color:#fff">Your Name</div>
+                <div style="font-size:8.5px;color:#888;margin-top:1px">Founder, Your Company</div>
+              </div>
+              <div class="nct-btn nct-save">Save contact</div>
+              <div class="nct-links">
+                <div class="nct-link"><span style="background:#25D366"></span>WhatsApp</div>
+                <div class="nct-link"><span style="background:#E1306C"></span>Instagram</div>
+                <div class="nct-link"><span style="background:#0A66C2"></span>LinkedIn</div>
+                <div class="nct-link"><span style="background:#15B3A4"></span>Website</div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="nfc-card-2" style="position:absolute;width:260px;height:162px;border-radius:16px;padding:18px 20px;border:1px solid rgba(255,255,255,0.06);box-shadow:0 16px 48px rgba(0,0,0,0.7);background:linear-gradient(135deg,#1a1a1a,#0d0d0d,#141414);transform:rotate(3deg) translateX(30px) translateY(20px);z-index:5">
-        <div style="color:#333;font-size:8px;letter-spacing:.12em;text-transform:uppercase;font-family:'Poppins',sans-serif;margin-bottom:5px">PRESTIGE</div>
-        <div style="color:#bbb;font-family:'Poppins',sans-serif;font-weight:600;font-size:14px">Marcus Williams</div>
-        <div style="color:#333;font-size:10px;margin-top:2px">VP of Sales</div>
-        <svg style="position:absolute;bottom:14px;right:14px;opacity:.15" width="26" height="26" fill="none" stroke="#fff" stroke-width="1.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 017.424 0M5.106 11.856c3.807-3.808 9.98-3.808 13.788 0M1.924 8.674c5.565-5.565 14.587-5.565 20.152 0M12.53 18.22l-.53.53-.53-.53a.75.75 0 011.06 0z"/></svg>
-      </div>
-      <div style="position:absolute;bottom:-4px;right:12px;background:rgba(255,255,255,0.05);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,0.09);border-radius:12px;padding:7px 13px;display:flex;align-items:center;gap:7px">
-        <div style="width:6px;height:6px;border-radius:50%;background:#aaa;animation:pulse-ring 2s ease-out infinite"></div>
-        <span style="color:#777;font-size:12px;font-weight:500">Tap to share profile</span>
+      <div class="nct-caption">
+        <span class="nct-dot"></span><span>Tap the card on any phone. Your profile opens, no app needed.</span>
       </div>
     </div>
   </div>
